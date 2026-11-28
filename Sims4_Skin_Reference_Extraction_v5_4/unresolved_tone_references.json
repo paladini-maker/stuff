@@ -1,0 +1,2638 @@
+[
+  {
+    "tgi": "B6C8B6A0:00000000:000E8098170B8BA4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFCB skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:00AB24658F27EEAF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024555 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:02B3F3677F40BAA6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C96 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0547A1D19DDCBE2C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040DFA skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:064885E3483BA916",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:06624B6DEE6D2069",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E61 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:077401212A10D430",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA6 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:07F071E86FA574C3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:07F4760A00DC4142",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0865928565B41FCE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABF skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:08FA501D0A8123F5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B88 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:098008A9C38A8D29",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFCC skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0A5007B6E7032DFE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077D7 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0A6DE5567537DEC6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBDF skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0C768A1BAE356EC4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A93 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0D0A91CEDB49575D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0E1F3620D5A08071",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E2 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0EB6C1F593EA5BC9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AAA skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0F5790725CC3297B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA0 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:134B0B4D885D95E8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768B9 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:15A7C1A0598ED730",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:16DAF0013B7FE80F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8E skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:17438CCB431A9BC7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E2 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1783103DC285B731",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040719 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:18170DDB95457AFA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B89 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:18C73AD23D3C7FDA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111C skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:190B155DABEAEE44",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2F skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:19A135658CD9E3F8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000003840 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1A78AD789A840920",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1A96B61084330E3B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABE skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1B1FA24AE3BD18EE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBF8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040717 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040718 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040719 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004071D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000407EF skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000407F0 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000407F1 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040808 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040814 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A7A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AA9 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AAA skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040ABF skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC4 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B89 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8E skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA3 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA4 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA5 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040F59 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004111A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004111C skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1BDA891EFF36FFF2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080F skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1D9A05FEECFD9326",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1ED58E02381EA7C1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024553 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1FC7BDD55EB6CA76",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1FD197B82CCD1E60",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F69 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1FEA76344EC3DCC9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040808 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:20A63B88C8051335",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBDF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:22DE1C33580162D9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BB skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24AA3DCB43EFFBFC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA1 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24EA8E52ECC45CE8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9E skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24EA8E52ECC45CE9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24EA8E52ECC45CEA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBF8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24EA8E52ECC45CEE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDFB skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24EA8E52ECC45CEF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDA5 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:25F2B528D99365F9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040809 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:266E20B0966DB869",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFD skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:268E78D240195FA7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC0 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:26B3B767B60C05D2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDFB skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:288F5A2D381970C2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:294C29D06DE1D089",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040717 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2AB90DE2189BDA93",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2B8AB70DA23D505B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2C7B21D617BB419B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000003840 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2CD2A766DE164BBE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAC skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040BAE skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2D81121A7BB27741",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAC skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2D82D5326BD47BB4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F58 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2E08B05B2D8C3B07",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EC00 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2EBA1A440CDDAFF1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406EA skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2F189EBE16B129A5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406F5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:2F1DA20BCAC0F00D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F68 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:30336518096EE93F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9E skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:304F36D9051B0211",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A92 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3073260570836CEF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040719 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:313CD3543B7376DD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:31FA917F0A80DC8B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:32948DD8005B63F9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:32A45FF0781A19C4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC7 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:33C7B5CCFC3B0397",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:351E85FB558D2545",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000410FC skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:352E4F8C8212CDFC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F5A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000002F69 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000003840 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000000AFC7 skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:359344FDD1802752",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C95 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:35AEA21063B8254F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A92 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3617F10DE65A735F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC7 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3642A5C390CC06B0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9E skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3883E418EF78EEC0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F5A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:389B0A205DA2D0B9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3B319A33BB703DBB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E4 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3BFBBDE6E8B1E50C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2F skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3E4370D94C1D0115",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3EA8921F4BB16822",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040814 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3EA9D637324EA918",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3F19D4743F3C9C92",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701A8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3FA4321D2E295C18",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A7A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4035C58FADDA9DEA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4062A1F895F3F9F6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080E skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:42451EB4E73D3171",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407ED skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4278814CF1C63699",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BD skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:42F105B33F8DA14A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:42F249CB262AE220",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:432AA630F90A95A4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C92 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:43334E92AC4CCC3C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:44AC5811F30A3B7C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077FA skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:454521EE7B2D2B7C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8F skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:46200BC53916B415",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024551 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:466A3E3AF6072DF4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8F skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:48716BE50C322B1E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F59 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4871817F495B3C05",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDA5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:48AEC5CA13F50E59",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E5F skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:496CEA3BED993073",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFD skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:49911FFF5EAE023F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:49E70DF3A51F0009",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8E skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4B53F2054FD90A13",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8C skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4DA4B25FD6ABCC76",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAE skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4F258F49FF0CCFCF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AAA skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4F5284B79E9492DF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F6B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4FD87D2F83B9DFE4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040DFA skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:50DB55BFFBF90947",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9F skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:510E0A28A7C09C6F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:515A6E4DAD2077D3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EF skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:51BC9FCAC47090F5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA4 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5350FB397AFAECF7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040810 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:53DA39F85F3EB105",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BC0 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:55113E0A09CB621F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A79 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:55259B25B578E558",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080C skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:564986339AF554CF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2E skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:56C7B27FEE3AB724",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BA skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:56DD89E6C8093630",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071C skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:57464CC80CCF433E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000023A92 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:57510F1564CF5D85",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C94 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:57E8EE64FB9C8325",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077D6 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000000AFC8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000000AFCB skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000002EBDF skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000002EBFF skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406E0 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406E2 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406E3 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406E4 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406E5 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406EA skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000406F5 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040716 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004071A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004071B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004071C skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000407ED skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000407EE skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040809 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080C skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080E skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000004080F skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040810 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A79 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A8A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A8B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A8D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A92 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040A93 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AA6 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AA7 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AA8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AB6 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AB7 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AB8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AB9 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040ABE skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC0 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC1 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC2 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC3 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC5 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC6 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC7 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040AC9 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2C skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2E skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B2F skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B87 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B88 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8C skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B8F skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B90 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B91 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B92 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040B93 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040BC0 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C92 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C94 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C95 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C96 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C97 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C9D skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C9E skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040C9F skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA0 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA1 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA2 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040CA8 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040DFA skin_set[1].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040DFA skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040E5F skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040E60 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040E61 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040E62 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040E63 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040F58 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040F5A skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000040F5B skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000410FC skin_set[1].overlay_instance",
+      "TONE 0354796A:00000000:00000000000410FC skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:0000000000041118 skin_set[1].overlay_instance",
+      "TONE 0354796A:00000000:0000000000041118 skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:593DF9FA25A8DDE2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040718 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5A94362D61837B4B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B88 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5BB57D921EE49100",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB9 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5BCC7E56F2AD6D3B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406F5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5BE99AD6848407FE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5C96A20A1FEF148C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:5CBEAC61A2E99E2B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024552 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:600EDD321B371201",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024554 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6145F8066AB16DCD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8C skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:616E55B576CA035C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:61D31E15132580EC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F1 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6312D94A4D191DB0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB9 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:633AFD2654737620",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071C skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6400D5EB84DEB73C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F58 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64270809A6B12DE3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BC0 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B90 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B91 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B92 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040DFA skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080C skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3C5E084493D9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000410FC skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B89 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8F skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8E skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495A7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8C skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495AA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F59 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3D5E084495AB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E08449770",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071C skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E08449772",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC9 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E08449774",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E08449775",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC7 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E08449777",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC6 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3E5E0844977F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3F5E084498C8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E63 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3F5E084498CA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC5 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3F5E084498CB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2E skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3F5E084498CD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406EA skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD3F5E084498CF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406F5 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A94",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F1 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A95",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A98",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA5 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A99",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC3 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A9A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC4 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A9B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F0 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A9D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA2 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A9E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA3 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD405E08449A9F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA4 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C66",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111C skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C67",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C68",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EE skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C69",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC2 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C6A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC1 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C6B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407ED skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C6C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C6D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC0 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD415E08449C6E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E21",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA0 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E23",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9F skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E24",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA1 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E25",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040717 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E27",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E2A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040718 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD425E08449E2B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040719 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9E skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2F skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080E skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FF7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FFC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000041118 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD435E08449FFD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040716 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A140",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA6 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A141",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E5 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A149",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A92 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A93 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E2 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E3 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD445E0844A14F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E4 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD455E0844A312",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E0 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD455E0844A313",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A870",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2B skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A871",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2C skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A872",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2D skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A873",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E61 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A875",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E5F skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A876",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A877",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E60 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A87C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E62 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD485E0844A87D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040810 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB9 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C97 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C2",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C96 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040809 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB7 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9C6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB6 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9CE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080F skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD495E0844A9CF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABE skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB92",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAE skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB93",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040808 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB98",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A7A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB99",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BC0 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB9B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A79 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB9C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B93 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB9D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAC skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB9E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B87 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4A5E0844AB9F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B88 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD64",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F58 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD65",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AAA skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD68",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD69",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA7 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD6A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040814 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD6B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA9 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD6C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C92 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD6E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C95 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:64AD4B5E0844AD6F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C94 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:66B889B0A97E4801",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDFB skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:68C7F950E24FCE2B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B90 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:697425FFD8703357",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAC skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6983CE0EDC96D068",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6BE013122B21ECB6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B91 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6BF31A4A184D7352",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC4 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6C62BE25AE8D4C2F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA9 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6E82553377BDBE0A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6EB6DA60EA2CD641",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA2 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:703DF1B9A20C4617",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E61 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:71DB7D97B4493E5E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBF8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:71E5B6490645649B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C94 skin_set[1].texture_instance",
+      "TONE 0354796A:00000000:0000000000040C95 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7279C82A5E88318F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040717 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:74847B80361796B3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:74E64EBBAC330494",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EDA5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:762E29DCFA219DA3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E60 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7767F3B8A7E63B61",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AB skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:79A871122E00B623",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000410FC skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:79D8DE1D5CE60D62",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F59 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7C5061B55621C080",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA6 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7C7167AA87E1BDA8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9E skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7D8B824265297EE6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111C skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7E2DAC8077151088",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F68 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7E5594AB8B6F9452",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABF skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7F066F36FA7AD4FC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000041118 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7F7D866EEC1B26C5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFF skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7FCD60E852690088",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9A skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7FDE5A65BA2BC722",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC1 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:807413E59559F137",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077D7 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:80BB0B2DCFBD5FDE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040814 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:80F38EE8A062F5CE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077D6 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:83640916518BB833",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA7 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:83CC4A2217062ABE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B87 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8426CDF9AE08004A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC9 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:84606E776784F4A4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:87298F36C54599DB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C97 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:886681CAE818C918",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA5 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:88FEC1A504E35B5A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C96 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:89E48E10826F6D59",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC7 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:89F910536CBEEC71",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768B8 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8A396DAA2BEFE7A7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040809 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8AB776E739B97325",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E4 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8B1D141ED5FC77C6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B89 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8B458180FCEC4A55",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFCB skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8B50F540A355DF28",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8CDBAB7D5E7BC05D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E60 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8D9969A82D89260B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2C skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8DBB7F0485269A9C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F6A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8E07879491398D16",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8F3F9CC95B85AF83",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8F8EA025C0D5A2AF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC7 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:8F98220B712EC508",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000007AD4 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:90D43336D542AAAC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C92 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:90D8D5DCD9497597",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:91FEBF2381B5E89A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:93D6FA153C8DD795",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA7 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:9510023ECDB91005",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC3 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:958683ED77342E42",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B87 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:95B2FE31A994F750",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:964706507845C11F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F0 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:96A1F302F41215FA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000024556 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:96C90E00315ECD23",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:9859476550287E42",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AC skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:9BC9FE73CFFDDA4B",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA4 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A05001C0A9A4D82A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040BAE skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A17B4BB1BE1F6470",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701A7 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A2091664190F7774",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA1 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A27EAE75B2E14098",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000005545 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A2A2858C39C17765",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F69 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A410440E2F3A749E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040718 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A4BFF46F9998AB45",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F5A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A5CE2A06B1A2F1B4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E62 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A610381EF5693AAD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077FA skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AAB996554B112F68",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EE skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AAC37344CB64D6E9",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:ACE957B760A09AE3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC3 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AD3DDF00C2BAFDB4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F6B skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AD98866C1D07AB2F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407ED skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AE92100ED5E2B2A1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A79 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AEE239CA0273A437",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B92 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AF2AFEFDAEF85F32",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B1AEA999B9F226ED",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C97 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B1B7AD7965F46288",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B1E05E0265B80635",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8B skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B23675AD925FA057",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA2 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B3B8B84939BADFFB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B431B23959178819",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9F skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B763F223689BFCA3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC6 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B767C1BD11D80569",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB7 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B78775134438F253",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B78872FFA78C517E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B8F52B1A9623EFFA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB6 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BAB73AE4880F7C89",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000007AD4 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BBA4B4A220125247",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406EA skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BBE438149F7D6DB1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BC4880B9525C6AC8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E63 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BCD0AB4D37604BC3",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768B7 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BCE4D02F8DB9B74D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004111A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BD4519588189FF54",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BD6C3D3488E2A4C4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC8 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BED9D54F777BBFA0",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040C9E skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C03BB0F5DC2EB672",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E3 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C0C77846B35C2FBB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000005545 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C0CC7D2CCF38926D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000005545 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000077D7 skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:00000000000077FA skin_set[2].overlay_instance",
+      "TONE 0354796A:00000000:000000000000AFC5 skin_set[2].overlay_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C0EAE5E3E0E207AA",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E0 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C1374A08E641E3EE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080F skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C13936F6106574FD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C44B9E0B2BBB9349",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C5021268858089BE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA3 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C6690E29E8E02134",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000041118 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C68BDD8B6D2D5CA7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BE skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C73E7FA3F0FD874D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F6A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C7A19B08AD119C4C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A93 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C8843108E131AE7F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040F5A skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C940E39B631D119F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002ED9A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C97D5ADB89ACCCDE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC1 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:CA36EDC7094054F7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040808 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:CC2658C40B7B2533",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC2 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:CD0D11B1FDF8EA0D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA0 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:CED44088F39BE745",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D1EE4E0165033F9D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000077D6 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D235A195E256C231",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701A9 skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D2498DBCF12F566D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D388160D147E6961",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040810 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D41344EE5D454C28",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EE skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D4B05EAFE212B891",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2E skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D4B4107398AEA9AD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBF8 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D50CC25BAB083695",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC2 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D59DFB2B186B2D5D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC6 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D63863CFCB77EFA4",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F1 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D65675B99074307D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B90 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D6C9D7424B28FA16",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC9 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D78F79D5561EB101",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AA skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D81A4DBEB7F6546A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B91 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:D99682E48F3217AC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DAA547601D831E7C",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E62 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DAC69A7F02EF5BD1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC0 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DE48D39B31239B42",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040CA3 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DEB959F3BA247158",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080C skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DEE6DF41BE121009",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B92 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E178A2FA90DEB407",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AD skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E191CF44F9E40AEF",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB7 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E1A0B9C371B99F86",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AB6 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E1D22E2C1D7F136E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E3 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E251E6FCE82C0E8D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407EF skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E496ED668AD2546A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004080E skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E555A280038E7EE7",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BC skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E6564F105CC1BCA5",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040ABE skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E8EB542D0D7E111A",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8D skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E97CA1C4A6AB572E",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000768BF skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:EA23467759992F1F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBDF skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:EAD1D1EA407D8477",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A8A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:EC6FADABA40C27DD",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B2C skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:EC707FF8A33903ED",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EC00 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:ED138263F4CA76EB",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000004071D skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:ED44682F862F2E28",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFCC skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:ED55A1602C6B065F",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E5F skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:EDA7F5D53536198D",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B8A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F0C772267AF6B1DC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B93 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F205DA36B3A382F6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000406E0 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F422FA304BBB98E1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040716 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F59C7BC7DB4E8368",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFD skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F7545FBC8FD21FA1",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000407F0 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F7B2231057F2A377",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040716 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F90383E5CF76BBDE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000000AFC5 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F982CF072D4DC471",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AA9 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FB171BBF7ED0B1C8",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000002F6B skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FB46161A521AA688",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040E63 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FBF65BE6DED000CE",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040AC4 skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FC541A26AD414072",
+    "referenced_by": [
+      "TONE 0354796A:00000000:00000000000701AE skin_set[0].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FD2EAEEF603B5EBC",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EC00 skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FD740DF0C3D44A18",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040A7A skin_set[1].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FE10AB60F23834D6",
+    "referenced_by": [
+      "TONE 0354796A:00000000:000000000002EBFF skin_set[2].texture_instance"
+    ]
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:FFC7261418D6FF94",
+    "referenced_by": [
+      "TONE 0354796A:00000000:0000000000040B93 skin_set[1].texture_instance"
+    ]
+  }
+]

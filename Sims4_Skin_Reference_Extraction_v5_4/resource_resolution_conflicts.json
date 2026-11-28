@@ -1,0 +1,502 @@
+[
+  {
+    "tgi": "3453CF95:00000000:373865F08964CB5A",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:3E68F8B6F44DA2AA",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:4E98E609649F07A2",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:52BEDC176E3BA863",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:61034109E2AC3B2A",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:9953316D1243AED3",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:A8C6890A0C041848",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:BA06FB95D3938221",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:C7B7131033261079",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:DE1EE1C14F392A50",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "3453CF95:00000000:F20E1DF06240FD98",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:06D0A7C3B8955733",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:0FA580CFB88DE3D4",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:12D533D4012ADD53",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:18FCD6BD6F96DE74",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1E07B5941A387803",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:1F520649C6E530AD",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:24A309FD70B1E4BD",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:27A419EDB1D8CE86",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:288E3A9793C8E1B5",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:30AC9D3401EA76C0",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3275143DEC141D18",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:331E99A4E72218E4",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3AAF1F86EC570A8F",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:3C9CA78D6CE665C8",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4B68FC7385EB02A5",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:4DA5010316F1BFBF",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:647DDF568A1933C7",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6A78F9EA79829A7C",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:6DFB7AB2E7506F3C",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:74B9D4FD81730D75",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7567CCEA4E872383",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7AD1D50F8910B207",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:7BDC7AF8D36A00DD",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild8.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild8.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:91E202ED76546415",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:98761C4FE0E5619A",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:9DAE380C85D28E27",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:A4F4ECD610FF3176",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AAA33698452DBB8E",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:AB4F6DED84929D80",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B0119853C3B5D062",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:B1730B45DACDC7B8",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:BA4995C5F06DFEF8",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild6.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild6.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C4234FBA02BC8F92",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:C9F99BDA1AF7C125",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:DF17C935279D2CE7",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:E6F693EE1E6D9AC0",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F4350416521A932F",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientFullBuild7.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Client\\ClientDeltaBuild7.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F4CE667354DF587F",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP07\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  },
+  {
+    "tgi": "B6C8B6A0:00000000:F8C37873E10354A8",
+    "active_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP01\\ClientFullBuild0.package"
+    ],
+    "tombstone_packages": [
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\ClientDeltaBuild0.package"
+    ],
+    "status": "package_precedence_requires_runtime_order"
+  }
+]

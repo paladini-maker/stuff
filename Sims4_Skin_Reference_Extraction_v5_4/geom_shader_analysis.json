@@ -1,0 +1,3155 @@
+[
+  {
+    "tgi": "015A1849:00A9E623:3E68F8B6F44DA2AA",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 26808,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        4497117692595905194
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00A9E621:3E68F8B6F44DA2AA",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 65492,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        4497117692595905194
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00A9E622:3E68F8B6F44DA2AA",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 42036,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        4497117692595905194
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00A9E620:3E68F8B6F44DA2AA",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 8633,
+    "tgi_size": 20,
+    "shader_hash": 3104856685,
+    "shader": "Phong",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 552,
+      "calculated_size": 552,
+      "param_count": 23,
+      "parameters": [
+        {
+          "hash": "0x6A05ED6A",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 384,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF2EEA6EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 388,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xE77A2B60",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 396,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xB95C43EB",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 400,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 408,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 412,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 424,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x4992BFD0",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 436,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xA0BCBE31",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 440,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 444,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x521AA100",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 448,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 452,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x1B9D3AC5",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 464,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 468,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 472,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x2D4E507E",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 484,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 492,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0xC45A5F41",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 496,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 500,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x0950E7D4",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 512,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 516,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0x583DF357",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 532,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 536,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        4497117692595905194
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00D1B738:3E68F8B6F44DA2AA",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 138296,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        4497117692595905194
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00954735:C7B7131033261079",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 41912,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        14390992094584246393
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00954734:C7B7131033261079",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 30256,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        14390992094584246393
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00954736:C7B7131033261079",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 65088,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        14390992094584246393
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:00954737:C7B7131033261079",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 137928,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        14390992094584246393
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:000790D7:C7B7131033261079",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 8633,
+    "tgi_size": 20,
+    "shader_hash": 3104856685,
+    "shader": "Phong",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 552,
+      "calculated_size": 552,
+      "param_count": 23,
+      "parameters": [
+        {
+          "hash": "0x6A05ED6A",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 384,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF2EEA6EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 388,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xE77A2B60",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 396,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xB95C43EB",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 400,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 408,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 412,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 424,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x4992BFD0",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 436,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xA0BCBE31",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 440,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 444,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x521AA100",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 448,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 452,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x1B9D3AC5",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 464,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 468,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 472,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x2D4E507E",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 484,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 492,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0xC45A5F41",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 496,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 500,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x0950E7D4",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 512,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 516,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0x583DF357",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 532,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 536,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        14390992094584246393
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:007DC6C3:9953316D1243AED3",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 42481,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        11048228655397580499
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:007DC6C0:9953316D1243AED3",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 65401,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        11048228655397580499
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:007DC6C2:9953316D1243AED3",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 30809,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        11048228655397580499
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:007DC6C1:9953316D1243AED3",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 141709,
+    "tgi_size": 20,
+    "shader_hash": 1417909433,
+    "shader": "SimSkin",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 388,
+      "calculated_size": 388,
+      "param_count": 15,
+      "parameters": [
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 256,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0xBA2D1AB9",
+          "name": "NormalUVScale",
+          "value_type": 1,
+          "count": 2,
+          "extra": 272,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 280,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 284,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 296,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 308,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x3C45E334",
+          "name": "NormalMapScale",
+          "value_type": 1,
+          "count": 1,
+          "extra": 312,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 316,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 328,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 332,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 344,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 348,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x8286D3EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 360,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xFF29E4B9",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 364,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 372,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        11048228655397580499
+      ]
+    ],
+    "tgi_size_matches": true
+  },
+  {
+    "tgi": "015A1849:000A0045:9953316D1243AED3",
+    "source_package": "ClientFullBuild0.package",
+    "valid_header": true,
+    "version": 12,
+    "tgi_offset": 8682,
+    "tgi_size": 20,
+    "shader_hash": 3104856685,
+    "shader": "Phong",
+    "mtnf": {
+      "valid": true,
+      "declared_size": 552,
+      "calculated_size": 552,
+      "param_count": 23,
+      "parameters": [
+        {
+          "hash": "0x6A05ED6A",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 384,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF2EEA6EC",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 388,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0xE77A2B60",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 396,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0xB95C43EB",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 400,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0x05D22FD3",
+          "name": "Transparency",
+          "value_type": 1,
+          "count": 1,
+          "extra": 408,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x2CE11842",
+          "name": "Specular",
+          "value_type": 1,
+          "count": 3,
+          "extra": 412,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "hash": "0x988403F9",
+          "name": "Transparent",
+          "value_type": 1,
+          "count": 3,
+          "extra": 424,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x4992BFD0",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 436,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xA0BCBE31",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 440,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0xDAA9532D",
+          "name": "IndexOfRefraction",
+          "value_type": 1,
+          "count": 1,
+          "extra": 444,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x521AA100",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 448,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x73C9923E",
+          "name": "Reflective",
+          "value_type": 1,
+          "count": 3,
+          "extra": 452,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x1B9D3AC5",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 464,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x29BCDD1F",
+          "name": "Reflectivity",
+          "value_type": 1,
+          "count": 1,
+          "extra": 468,
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "hash": "0x3BD441A0",
+          "name": "Emission",
+          "value_type": 1,
+          "count": 3,
+          "extra": 472,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x2D4E507E",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 2,
+          "extra": 484,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "hash": "0xF755F7FF",
+          "name": "Shininess",
+          "value_type": 1,
+          "count": 1,
+          "extra": 492,
+          "values": [
+            20.0
+          ]
+        },
+        {
+          "hash": "0xC45A5F41",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 496,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "hash": "0x04A5DAA3",
+          "name": "Ambient",
+          "value_type": 1,
+          "count": 3,
+          "extra": 500,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hash": "0x0950E7D4",
+          "name": "UnknownParameter",
+          "value_type": 2,
+          "count": 1,
+          "extra": 512,
+          "values": [
+            0
+          ]
+        },
+        {
+          "hash": "0x6CC0FD85",
+          "name": "DiffuseMap",
+          "value_type": 4,
+          "count": 4,
+          "extra": 516,
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "hash": "0x583DF357",
+          "name": "UnknownParameter",
+          "value_type": 1,
+          "count": 1,
+          "extra": 532,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "hash": "0x637DAA05",
+          "name": "Diffuse",
+          "value_type": 1,
+          "count": 4,
+          "extra": 536,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "internal_tgi": [
+      [
+        11720834,
+        0,
+        11048228655397580499
+      ]
+    ],
+    "tgi_size_matches": true
+  }
+]

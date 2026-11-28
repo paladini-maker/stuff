@@ -1,0 +1,264 @@
+[
+  {
+    "name": "yuSkinDetail_MoleLtLip",
+    "casp_tgi": "034AEECB:00000000:0000000000008F10",
+    "body_type_decimal": 43,
+    "body_type_hex": "0x2B",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:4E98E609649F07A2"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yuSkinDetail_MoleRtCheek",
+    "casp_tgi": "034AEECB:00000000:0000000000008F11",
+    "body_type_decimal": 56,
+    "body_type_hex": "0x38",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:BA06FB95D3938221"
+    ],
+    "lods": []
+  },
+  {
+    "name": "cuSkinDetail_FrecklesFace",
+    "casp_tgi": "034AEECB:00000000:0000000000008FA2",
+    "body_type_decimal": 39,
+    "body_type_hex": "0x27",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:61034109E2AC3B2A"
+    ],
+    "lods": []
+  },
+  {
+    "name": "cuSkinDetail_FrecklesNose",
+    "casp_tgi": "034AEECB:00000000:0000000000008FA3",
+    "body_type_decimal": 39,
+    "body_type_hex": "0x27",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:A8C6890A0C041848"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yuSkinDetail_FrecklesFace",
+    "casp_tgi": "034AEECB:00000000:0000000000008FA4",
+    "body_type_decimal": 39,
+    "body_type_hex": "0x27",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:F20E1DF06240FD98"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yuSkinDetail_FrecklesNose",
+    "casp_tgi": "034AEECB:00000000:0000000000008FA5",
+    "body_type_decimal": 39,
+    "body_type_hex": "0x27",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:373865F08964CB5A"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yuSkinDetail_CreaseForehead",
+    "casp_tgi": "034AEECB:00000000:0000000000009043",
+    "body_type_decimal": 38,
+    "body_type_hex": "0x26",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:52BEDC176E3BA863"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yuSkinDetail_CreaseMouth",
+    "casp_tgi": "034AEECB:00000000:0000000000009044",
+    "body_type_decimal": 57,
+    "body_type_hex": "0x39",
+    "textureIndex": 1,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "3453CF95:00000000:DE1EE1C14F392A50"
+    ],
+    "lods": []
+  },
+  {
+    "name": "yfHead",
+    "casp_tgi": "034AEECB:00000000:0000000000001B41",
+    "body_type_decimal": 3,
+    "body_type_hex": "0x3",
+    "textureIndex": 6,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "015A1849:00A9E623:3E68F8B6F44DA2AA",
+      "015A1849:00A9E621:3E68F8B6F44DA2AA",
+      "015A1849:00A9E622:3E68F8B6F44DA2AA",
+      "015A1849:00A9E620:3E68F8B6F44DA2AA",
+      "015A1849:00D1B738:3E68F8B6F44DA2AA",
+      "3453CF95:00000000:3E68F8B6F44DA2AA",
+      "AC16FBEC:00000000:3E68F8B6F44DA2AA"
+    ],
+    "lods": [
+      {
+        "lod": 3,
+        "indices": [
+          1
+        ]
+      },
+      {
+        "lod": 1,
+        "indices": [
+          2
+        ]
+      },
+      {
+        "lod": 2,
+        "indices": [
+          3
+        ]
+      },
+      {
+        "lod": 0,
+        "indices": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ymHead",
+    "casp_tgi": "034AEECB:00000000:000000000000229C",
+    "body_type_decimal": 3,
+    "body_type_hex": "0x3",
+    "textureIndex": 6,
+    "normalMapIndex": 0,
+    "specularIndex": 0,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "015A1849:00954735:C7B7131033261079",
+      "015A1849:00954734:C7B7131033261079",
+      "015A1849:00954736:C7B7131033261079",
+      "015A1849:00954737:C7B7131033261079",
+      "015A1849:000790D7:C7B7131033261079",
+      "3453CF95:00000000:C7B7131033261079",
+      "AC16FBEC:00000000:C7B7131033261079"
+    ],
+    "lods": [
+      {
+        "lod": 2,
+        "indices": [
+          1
+        ]
+      },
+      {
+        "lod": 3,
+        "indices": [
+          2
+        ]
+      },
+      {
+        "lod": 1,
+        "indices": [
+          3
+        ]
+      },
+      {
+        "lod": 0,
+        "indices": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "cuHead",
+    "casp_tgi": "034AEECB:00000000:0000000000006CA8",
+    "body_type_decimal": 3,
+    "body_type_hex": "0x3",
+    "textureIndex": 6,
+    "normalMapIndex": 0,
+    "specularIndex": 8,
+    "material_hash": "0x811C9DC5",
+    "igt": [
+      "00000000:00000000:0000000000000000",
+      "015A1849:007DC6C3:9953316D1243AED3",
+      "015A1849:007DC6C0:9953316D1243AED3",
+      "015A1849:007DC6C2:9953316D1243AED3",
+      "015A1849:007DC6C1:9953316D1243AED3",
+      "015A1849:000A0045:9953316D1243AED3",
+      "3453CF95:00000000:9953316D1243AED3",
+      "AC16FBEC:00000000:9953316D1243AED3",
+      "BA856C78:00000000:BA2225314E829BD1"
+    ],
+    "lods": [
+      {
+        "lod": 2,
+        "indices": [
+          1
+        ]
+      },
+      {
+        "lod": 1,
+        "indices": [
+          2
+        ]
+      },
+      {
+        "lod": 3,
+        "indices": [
+          3
+        ]
+      },
+      {
+        "lod": 0,
+        "indices": [
+          4,
+          5
+        ]
+      }
+    ]
+  }
+]
