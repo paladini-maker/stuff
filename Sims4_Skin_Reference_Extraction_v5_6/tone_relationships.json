@@ -3,7 +3,7 @@
     "tgi": "0354796A:00000000:00000000000406E0",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -116,7 +116,7 @@
     "tgi": "0354796A:00000000:00000000000406E2",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -229,7 +229,7 @@
     "tgi": "0354796A:00000000:00000000000406E3",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -342,7 +342,7 @@
     "tgi": "0354796A:00000000:00000000000406E4",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -455,7 +455,7 @@
     "tgi": "0354796A:00000000:00000000000406E5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -572,7 +572,7 @@
     "tgi": "0354796A:00000000:00000000000406EA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -689,7 +689,7 @@
     "tgi": "0354796A:00000000:00000000000406F5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -798,7 +798,7 @@
     "tgi": "0354796A:00000000:0000000000040716",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -915,7 +915,7 @@
     "tgi": "0354796A:00000000:0000000000040717",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1012,7 +1012,7 @@
     "tgi": "0354796A:00000000:0000000000040718",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1109,7 +1109,7 @@
     "tgi": "0354796A:00000000:0000000000040719",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1206,7 +1206,7 @@
     "tgi": "0354796A:00000000:000000000004071A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1299,7 +1299,7 @@
     "tgi": "0354796A:00000000:000000000004071B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1400,7 +1400,7 @@
     "tgi": "0354796A:00000000:000000000004071C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1501,7 +1501,7 @@
     "tgi": "0354796A:00000000:000000000004071D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1594,7 +1594,7 @@
     "tgi": "0354796A:00000000:00000000000407ED",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1695,7 +1695,7 @@
     "tgi": "0354796A:00000000:00000000000407EE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1792,7 +1792,7 @@
     "tgi": "0354796A:00000000:00000000000407EF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1889,7 +1889,7 @@
     "tgi": "0354796A:00000000:00000000000407F0",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -1982,7 +1982,7 @@
     "tgi": "0354796A:00000000:00000000000407F1",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2075,7 +2075,7 @@
     "tgi": "0354796A:00000000:0000000000040808",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2168,7 +2168,7 @@
     "tgi": "0354796A:00000000:0000000000040809",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2265,7 +2265,7 @@
     "tgi": "0354796A:00000000:000000000004080A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2362,7 +2362,7 @@
     "tgi": "0354796A:00000000:000000000004080B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2459,7 +2459,7 @@
     "tgi": "0354796A:00000000:000000000004080C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2568,7 +2568,7 @@
     "tgi": "0354796A:00000000:000000000004080D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2685,7 +2685,7 @@
     "tgi": "0354796A:00000000:000000000004080E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2786,7 +2786,7 @@
     "tgi": "0354796A:00000000:000000000004080F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -2895,7 +2895,7 @@
     "tgi": "0354796A:00000000:0000000000040810",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3004,7 +3004,7 @@
     "tgi": "0354796A:00000000:0000000000040814",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3109,7 +3109,7 @@
     "tgi": "0354796A:00000000:0000000000040A79",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3214,7 +3214,7 @@
     "tgi": "0354796A:00000000:0000000000040A7A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3319,7 +3319,7 @@
     "tgi": "0354796A:00000000:0000000000040A8A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3436,7 +3436,7 @@
     "tgi": "0354796A:00000000:0000000000040A8B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3549,7 +3549,7 @@
     "tgi": "0354796A:00000000:0000000000040A8D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3662,7 +3662,7 @@
     "tgi": "0354796A:00000000:0000000000040A92",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3771,7 +3771,7 @@
     "tgi": "0354796A:00000000:0000000000040A93",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3880,7 +3880,7 @@
     "tgi": "0354796A:00000000:0000000000040AA6",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -3993,7 +3993,7 @@
     "tgi": "0354796A:00000000:0000000000040AA7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4102,7 +4102,7 @@
     "tgi": "0354796A:00000000:0000000000040AA8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4211,7 +4211,7 @@
     "tgi": "0354796A:00000000:0000000000040AA9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4316,7 +4316,7 @@
     "tgi": "0354796A:00000000:0000000000040AAA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4421,7 +4421,7 @@
     "tgi": "0354796A:00000000:0000000000040AB6",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4522,7 +4522,7 @@
     "tgi": "0354796A:00000000:0000000000040AB7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4623,7 +4623,7 @@
     "tgi": "0354796A:00000000:0000000000040AB8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4724,7 +4724,7 @@
     "tgi": "0354796A:00000000:0000000000040AB9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4821,7 +4821,7 @@
     "tgi": "0354796A:00000000:0000000000040ABE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -4930,7 +4930,7 @@
     "tgi": "0354796A:00000000:0000000000040ABF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5039,7 +5039,7 @@
     "tgi": "0354796A:00000000:0000000000040AC0",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5144,7 +5144,7 @@
     "tgi": "0354796A:00000000:0000000000040AC1",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5245,7 +5245,7 @@
     "tgi": "0354796A:00000000:0000000000040AC2",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5346,7 +5346,7 @@
     "tgi": "0354796A:00000000:0000000000040AC3",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5439,7 +5439,7 @@
     "tgi": "0354796A:00000000:0000000000040AC4",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5532,7 +5532,7 @@
     "tgi": "0354796A:00000000:0000000000040AC5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5633,7 +5633,7 @@
     "tgi": "0354796A:00000000:0000000000040AC6",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5742,7 +5742,7 @@
     "tgi": "0354796A:00000000:0000000000040AC7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5847,7 +5847,7 @@
     "tgi": "0354796A:00000000:0000000000040AC8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -5960,7 +5960,7 @@
     "tgi": "0354796A:00000000:0000000000040AC9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6069,7 +6069,7 @@
     "tgi": "0354796A:00000000:0000000000040B2A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6166,7 +6166,7 @@
     "tgi": "0354796A:00000000:0000000000040B2B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6267,7 +6267,7 @@
     "tgi": "0354796A:00000000:0000000000040B2C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6368,7 +6368,7 @@
     "tgi": "0354796A:00000000:0000000000040B2D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6469,7 +6469,7 @@
     "tgi": "0354796A:00000000:0000000000040B2E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6570,7 +6570,7 @@
     "tgi": "0354796A:00000000:0000000000040B2F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6667,7 +6667,7 @@
     "tgi": "0354796A:00000000:0000000000040B87",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6764,7 +6764,7 @@
     "tgi": "0354796A:00000000:0000000000040B88",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6861,7 +6861,7 @@
     "tgi": "0354796A:00000000:0000000000040B89",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -6958,7 +6958,7 @@
     "tgi": "0354796A:00000000:0000000000040B8A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7055,7 +7055,7 @@
     "tgi": "0354796A:00000000:0000000000040B8B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7152,7 +7152,7 @@
     "tgi": "0354796A:00000000:0000000000040B8C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7249,7 +7249,7 @@
     "tgi": "0354796A:00000000:0000000000040B8D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7346,7 +7346,7 @@
     "tgi": "0354796A:00000000:0000000000040B8E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7443,7 +7443,7 @@
     "tgi": "0354796A:00000000:0000000000040B8F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7536,7 +7536,7 @@
     "tgi": "0354796A:00000000:0000000000040B90",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7633,7 +7633,7 @@
     "tgi": "0354796A:00000000:0000000000040B91",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7730,7 +7730,7 @@
     "tgi": "0354796A:00000000:0000000000040B92",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7827,7 +7827,7 @@
     "tgi": "0354796A:00000000:0000000000040B93",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -7920,7 +7920,7 @@
     "tgi": "0354796A:00000000:0000000000040BAC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8013,7 +8013,7 @@
     "tgi": "0354796A:00000000:0000000000040BAE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8106,7 +8106,7 @@
     "tgi": "0354796A:00000000:0000000000040BC0",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8207,7 +8207,7 @@
     "tgi": "0354796A:00000000:0000000000040C92",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8320,7 +8320,7 @@
     "tgi": "0354796A:00000000:0000000000040C94",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8433,7 +8433,7 @@
     "tgi": "0354796A:00000000:0000000000040C95",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8546,7 +8546,7 @@
     "tgi": "0354796A:00000000:0000000000040C96",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8643,7 +8643,7 @@
     "tgi": "0354796A:00000000:0000000000040C97",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8740,7 +8740,7 @@
     "tgi": "0354796A:00000000:0000000000040C9D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8837,7 +8837,7 @@
     "tgi": "0354796A:00000000:0000000000040C9E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -8946,7 +8946,7 @@
     "tgi": "0354796A:00000000:0000000000040C9F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9059,7 +9059,7 @@
     "tgi": "0354796A:00000000:0000000000040CA0",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9168,7 +9168,7 @@
     "tgi": "0354796A:00000000:0000000000040CA1",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9273,7 +9273,7 @@
     "tgi": "0354796A:00000000:0000000000040CA2",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9374,7 +9374,7 @@
     "tgi": "0354796A:00000000:0000000000040CA3",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9475,7 +9475,7 @@
     "tgi": "0354796A:00000000:0000000000040CA4",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9572,7 +9572,7 @@
     "tgi": "0354796A:00000000:0000000000040CA5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9665,7 +9665,7 @@
     "tgi": "0354796A:00000000:0000000000040CA8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9758,7 +9758,7 @@
     "tgi": "0354796A:00000000:0000000000040DFA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9855,7 +9855,7 @@
     "tgi": "0354796A:00000000:0000000000040E5F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -9952,7 +9952,7 @@
     "tgi": "0354796A:00000000:0000000000040E60",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10053,7 +10053,7 @@
     "tgi": "0354796A:00000000:0000000000040E61",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10158,7 +10158,7 @@
     "tgi": "0354796A:00000000:0000000000040E62",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10267,7 +10267,7 @@
     "tgi": "0354796A:00000000:0000000000040E63",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10368,7 +10368,7 @@
     "tgi": "0354796A:00000000:0000000000040F58",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10465,7 +10465,7 @@
     "tgi": "0354796A:00000000:0000000000040F59",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10558,7 +10558,7 @@
     "tgi": "0354796A:00000000:0000000000040F5A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10655,7 +10655,7 @@
     "tgi": "0354796A:00000000:0000000000040F5B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10764,7 +10764,7 @@
     "tgi": "0354796A:00000000:00000000000410FC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10873,7 +10873,7 @@
     "tgi": "0354796A:00000000:0000000000041118",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -10990,7 +10990,7 @@
     "tgi": "0354796A:00000000:000000000004111A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11103,7 +11103,7 @@
     "tgi": "0354796A:00000000:000000000004111C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11200,7 +11200,7 @@
     "tgi": "0354796A:00000000:0000000000002F5A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11301,7 +11301,7 @@
     "tgi": "0354796A:00000000:0000000000002F68",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11402,7 +11402,7 @@
     "tgi": "0354796A:00000000:0000000000002F69",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11499,7 +11499,7 @@
     "tgi": "0354796A:00000000:0000000000002F6A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11600,7 +11600,7 @@
     "tgi": "0354796A:00000000:0000000000002F6B",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11713,7 +11713,7 @@
     "tgi": "0354796A:00000000:0000000000002F6C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 138,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11763,7 +11763,7 @@
     "tgi": "0354796A:00000000:0000000000003840",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11872,7 +11872,7 @@
     "tgi": "0354796A:00000000:0000000000005545",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -11969,7 +11969,7 @@
     "tgi": "0354796A:00000000:00000000000077D6",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 250,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12086,7 +12086,7 @@
     "tgi": "0354796A:00000000:00000000000077D7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12183,7 +12183,7 @@
     "tgi": "0354796A:00000000:00000000000077FA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12300,7 +12300,7 @@
     "tgi": "0354796A:00000000:0000000000007AD4",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12401,7 +12401,7 @@
     "tgi": "0354796A:00000000:000000000000AFC5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12502,7 +12502,7 @@
     "tgi": "0354796A:00000000:000000000000AFC7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12615,7 +12615,7 @@
     "tgi": "0354796A:00000000:000000000000AFC8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12724,7 +12724,7 @@
     "tgi": "0354796A:00000000:000000000000AFC9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12817,7 +12817,7 @@
     "tgi": "0354796A:00000000:000000000000AFCA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -12910,7 +12910,7 @@
     "tgi": "0354796A:00000000:000000000000AFCB",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 238,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13023,7 +13023,7 @@
     "tgi": "0354796A:00000000:000000000000AFCC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13124,7 +13124,7 @@
     "tgi": "0354796A:00000000:0000000000023A92",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13217,7 +13217,7 @@
     "tgi": "0354796A:00000000:0000000000024551",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 202,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13306,7 +13306,7 @@
     "tgi": "0354796A:00000000:0000000000024552",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13399,7 +13399,7 @@
     "tgi": "0354796A:00000000:0000000000024553",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13492,7 +13492,7 @@
     "tgi": "0354796A:00000000:0000000000024554",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 226,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13597,7 +13597,7 @@
     "tgi": "0354796A:00000000:0000000000024555",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13690,7 +13690,7 @@
     "tgi": "0354796A:00000000:0000000000024556",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 202,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13779,7 +13779,7 @@
     "tgi": "0354796A:00000000:000000000002EBDF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 244,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13896,7 +13896,7 @@
     "tgi": "0354796A:00000000:000000000002EBF8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -13989,7 +13989,7 @@
     "tgi": "0354796A:00000000:000000000002EBFD",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14090,7 +14090,7 @@
     "tgi": "0354796A:00000000:000000000002EBFF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 232,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14199,7 +14199,7 @@
     "tgi": "0354796A:00000000:000000000002EC00",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 220,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14300,7 +14300,7 @@
     "tgi": "0354796A:00000000:000000000002ED9A",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14393,7 +14393,7 @@
     "tgi": "0354796A:00000000:000000000002ED9D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14486,7 +14486,7 @@
     "tgi": "0354796A:00000000:000000000002ED9E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 214,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14583,7 +14583,7 @@
     "tgi": "0354796A:00000000:000000000002EDA5",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -14676,7 +14676,7 @@
     "tgi": "0354796A:00000000:000000000002EDFB",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Data\\Simulation\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 208,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -15708,7 +15708,7 @@
     "tgi": "0354796A:00000000:00000000000148D1",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -15781,7 +15781,7 @@
     "tgi": "0354796A:00000000:00000000000148D8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -15854,7 +15854,7 @@
     "tgi": "0354796A:00000000:00000000000148D9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -15927,7 +15927,7 @@
     "tgi": "0354796A:00000000:00000000000148DA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16000,7 +16000,7 @@
     "tgi": "0354796A:00000000:00000000000148DB",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16073,7 +16073,7 @@
     "tgi": "0354796A:00000000:00000000000148DC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16146,7 +16146,7 @@
     "tgi": "0354796A:00000000:00000000000148DD",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16219,7 +16219,7 @@
     "tgi": "0354796A:00000000:00000000000148DE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16292,7 +16292,7 @@
     "tgi": "0354796A:00000000:00000000000148DF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP01\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 184,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16365,7 +16365,7 @@
     "tgi": "0354796A:00000000:0000000000036279",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16434,7 +16434,7 @@
     "tgi": "0354796A:00000000:000000000003627C",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16503,7 +16503,7 @@
     "tgi": "0354796A:00000000:000000000003627D",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16572,7 +16572,7 @@
     "tgi": "0354796A:00000000:000000000003627E",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16641,7 +16641,7 @@
     "tgi": "0354796A:00000000:000000000003627F",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16710,7 +16710,7 @@
     "tgi": "0354796A:00000000:0000000000036280",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16779,7 +16779,7 @@
     "tgi": "0354796A:00000000:0000000000036281",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16848,7 +16848,7 @@
     "tgi": "0354796A:00000000:0000000000036282",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -16917,7 +16917,7 @@
     "tgi": "0354796A:00000000:0000000000036283",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\Delta\\EP07\\SimulationDeltaBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 178,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -17994,7 +17994,7 @@
     "tgi": "0354796A:00000000:00000000000768B7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18055,7 +18055,7 @@
     "tgi": "0354796A:00000000:00000000000768B8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18116,7 +18116,7 @@
     "tgi": "0354796A:00000000:00000000000768B9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18177,7 +18177,7 @@
     "tgi": "0354796A:00000000:00000000000768BA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18238,7 +18238,7 @@
     "tgi": "0354796A:00000000:00000000000768BB",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18299,7 +18299,7 @@
     "tgi": "0354796A:00000000:00000000000768BC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18360,7 +18360,7 @@
     "tgi": "0354796A:00000000:00000000000768BD",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18421,7 +18421,7 @@
     "tgi": "0354796A:00000000:00000000000768BE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18482,7 +18482,7 @@
     "tgi": "0354796A:00000000:00000000000768BF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18543,7 +18543,7 @@
     "tgi": "0354796A:00000000:00000000000701A7",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18604,7 +18604,7 @@
     "tgi": "0354796A:00000000:00000000000701A8",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18665,7 +18665,7 @@
     "tgi": "0354796A:00000000:00000000000701A9",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18726,7 +18726,7 @@
     "tgi": "0354796A:00000000:00000000000701AA",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18787,7 +18787,7 @@
     "tgi": "0354796A:00000000:00000000000701AB",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18848,7 +18848,7 @@
     "tgi": "0354796A:00000000:00000000000701AC",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18909,7 +18909,7 @@
     "tgi": "0354796A:00000000:00000000000701AD",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -18970,7 +18970,7 @@
     "tgi": "0354796A:00000000:00000000000701AE",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
@@ -19031,7 +19031,7 @@
     "tgi": "0354796A:00000000:00000000000701AF",
     "source_package": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\The Sims 4\\EP19\\SimulationFullBuild0.package",
     "version": 12,
-    "parse_status": "partial_trailing_data",
+    "parse_status": "complete_with_opaque_extension",
     "parsed_size": 160,
     "trailing_bytes": 12,
     "skin_sets": [
